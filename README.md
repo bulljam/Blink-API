@@ -1,6 +1,6 @@
 # Blink
 
-Blink is a production-style URL shortener API built with FastAPI, SQLAlchemy, PostgreSQL, Alembic, and Pydantic v2. It keeps the architecture intentionally simple while still being clean, modular, and portfolio-ready.
+Blink is a URL shortener API built with FastAPI, SQLAlchemy, PostgreSQL, Alembic, and Pydantic v2. It provides short link creation, redirect handling, link lifecycle management, and click analytics through a REST interface.
 
 ## Features
 
