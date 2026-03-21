@@ -14,6 +14,7 @@ Blink is a URL shortener API built with FastAPI, SQLAlchemy, PostgreSQL, Alembic
 - Deactivate links with a soft-delete style flag
 - Health check endpoint
 - OpenAPI docs at `/docs`, `/redoc`, and `/openapi.json`
+- Checked-in OpenAPI YAML at `openapi.yaml`
 
 ## Tech Stack
 
@@ -94,6 +95,16 @@ pytest tests/test_health.py tests/test_links.py
 - `GET /api/v1/links/{short_code}/stats`
 - `DELETE /api/v1/links/{short_code}`
 - `GET /health`
+
+## OpenAPI Specification
+
+The repository includes a checked-in OpenAPI document at `openapi.yaml`.
+
+You can also use the live FastAPI-generated docs while the app is running:
+
+- `GET /openapi.json`
+- `GET /docs`
+- `GET /redoc`
 
 ## Example Requests
 
